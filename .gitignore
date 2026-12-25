@@ -1,0 +1,8 @@
+.venv/
+.pio/
+build/
+sitl/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+notes-uk/
